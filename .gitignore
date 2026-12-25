@@ -1,0 +1,51 @@
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# ML experiment and tracking artifacts
+mlruns/
+mlartifacts/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+# Python linting
+.ruff_cache/
+# Raw dataset
+data/spotify_history.csv
