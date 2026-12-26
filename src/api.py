@@ -25,7 +25,7 @@ app = FastAPI(
 )
 
 
-# i'm defining my response bodies, or request and response schemas, to have a preset of how data is presented to my endpoint
+# Define the request schema and validate incoming prediction data.
 class PredictionRequest(BaseModel):
     platform: str = Field(min_length=1)
     reason_start: str = Field(min_length=1)
@@ -38,7 +38,7 @@ class PredictionResponse(BaseModel):
     skip_probability: float
 
 
-# making a prediction service, so to simplify how much of code goes into my /predict endpoint
+# making a prediction service
 def make_prediction(request: PredictionRequest) -> PredictionResponse:
 
     input_data = pd.DataFrame(
@@ -66,7 +66,7 @@ def make_prediction(request: PredictionRequest) -> PredictionResponse:
     )
 
 
-# define my enpoints
+# define my endpoints
 @app.get("/")
 def home():
     return {

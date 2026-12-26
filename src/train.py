@@ -13,7 +13,7 @@ from sklearn.metrics import (
     roc_auc_score,
 )
 from sklearn.pipeline import Pipeline
-from sklearn.preprocessing import OneHotEncoder, StandardScaler
+from sklearn.preprocessing import OneHotEncoder
 
 DATA_PATH = "data/spotify_history.csv"
 CATEGORICAL_FEATURES = ["platform", "reason_start", "shuffle"]
@@ -92,7 +92,7 @@ def evaluate_model(model, X, y, name):
     )
 
     print(
-        "PR-AUC (Average Precision):",
+        "AP (Average Precision):",
         round(average_precision_score(y, probabilities), 4),
     )
 
